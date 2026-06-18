@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Employee Management System</h1>
+
+        <div class="form-section">
+
+            <input
+                type="text"
+                id="empName"
+                placeholder="Employee Name"
+            >
+
+            <input
+                type="number"
+                id="empAge"
+                placeholder="Age"
+            >
+
+            <input
+                type="text"
+                id="empDepartment"
+                placeholder="Department"
+            >
+
+            <input
+                type="number"
+                id="empSalary"
+                placeholder="Salary"
+            >
+
+            <button onclick="addEmployee()">
+                Add Employee
+            </button>
+
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search Employee"
+                onkeyup="searchEmployee()"
+            >
+
+            <button onclick="sortByName()">
+                Sort Name
+            </button>
+
+            <button onclick="sortBySalary()">
+                Sort Salary
+            </button>
+
+            <button onclick="deleteAllEmployees()">
+                Delete All
+            </button>
+
+        </div>
+
+        <h3>
+            Total Employees:
+            <span id="employeeCount">0</span>
+        </h3>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="employeeTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
